@@ -117,3 +117,7 @@ if ! shopt -oq posix; then
 fi
 
 . "$HOME/.local/bin/env"
+
+### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
+export PATH="/Users/tim/.rd/bin:$PATH"
+### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)

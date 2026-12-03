@@ -16,5 +16,7 @@
   "explorer.confirmDelete": false,
   "snyk.yesWelcomeNotification": false,
   "claudeCode.preferredLocation": "panel",
-  "continue.showInlineTip": false
+"continue.showInlineTip": false,
+"terminal.integrated.mouseWheelScrollSensitivity": 3,
+"terminal.integrated.gpuAcceleration": "off"
 }
