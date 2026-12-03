@@ -85,10 +85,6 @@ if [ -f ~/.sh_aliases ]; then
     . ~/.sh_aliases
 fi
 
-if ! command -v pi &> /dev/null; then
-  curl -fsSL https://pi.dev/install.sh | sh
-fi
-
 if [ -f "$HOME/.local/bin/env" ]; then
     . "$HOME/.local/bin/env"
 fi
